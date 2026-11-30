@@ -1,0 +1,404 @@
+{
+  "date": "2026-11-30",
+  "checked": 66,
+  "matched": 66,
+  "method": "One verse per book; checks book and version identifiers; does not store verse text.",
+  "results": [
+    {
+      "book": "创",
+      "returned": "创",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "出",
+      "returned": "出",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "利",
+      "returned": "利",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "民",
+      "returned": "民",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "申",
+      "returned": "申",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "书",
+      "returned": "书",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "士",
+      "returned": "士",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "得",
+      "returned": "得",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "撒上",
+      "returned": "撒上",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "撒下",
+      "returned": "撒下",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "王上",
+      "returned": "王上",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "王下",
+      "returned": "王下",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "代上",
+      "returned": "代上",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "代下",
+      "returned": "代下",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "拉",
+      "returned": "拉",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "尼",
+      "returned": "尼",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "斯",
+      "returned": "斯",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "伯",
+      "returned": "伯",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "诗",
+      "returned": "诗",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "箴",
+      "returned": "箴",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "传",
+      "returned": "传",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "歌",
+      "returned": "歌",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "赛",
+      "returned": "赛",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "耶",
+      "returned": "耶",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "哀",
+      "returned": "哀",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "结",
+      "returned": "结",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "但",
+      "returned": "但",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "何",
+      "returned": "何",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "珥",
+      "returned": "珥",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "摩",
+      "returned": "摩",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "俄",
+      "returned": "俄",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "拿",
+      "returned": "拿",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "弥",
+      "returned": "弥",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "鸿",
+      "returned": "鸿",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "哈",
+      "returned": "哈",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "番",
+      "returned": "番",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "该",
+      "returned": "该",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "亚",
+      "returned": "亚",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "玛",
+      "returned": "玛",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "太",
+      "returned": "太",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "可",
+      "returned": "可",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "路",
+      "returned": "路",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "约",
+      "returned": "约",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "徒",
+      "returned": "徒",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "罗",
+      "returned": "罗",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "林前",
+      "returned": "林前",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "林后",
+      "returned": "林后",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "加",
+      "returned": "加",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "弗",
+      "returned": "弗",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "腓",
+      "returned": "腓",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "西",
+      "returned": "西",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "帖前",
+      "returned": "帖前",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "帖后",
+      "returned": "帖后",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "提前",
+      "returned": "提前",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "提后",
+      "returned": "提后",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "多",
+      "returned": "多",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "门",
+      "returned": "门",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "来",
+      "returned": "来",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "雅",
+      "returned": "雅",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "彼前",
+      "returned": "彼前",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "彼后",
+      "returned": "彼后",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "约一",
+      "returned": "约一",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "约二",
+      "returned": "约二",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "约三",
+      "returned": "约三",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "犹",
+      "returned": "犹",
+      "version": "rcuv",
+      "match": true
+    },
+    {
+      "book": "启",
+      "returned": "启",
+      "version": "rcuv",
+      "match": true
+    }
+  ]
+}

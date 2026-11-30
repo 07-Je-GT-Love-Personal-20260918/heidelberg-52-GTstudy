@@ -115,5 +115,5 @@ def upgrade(R,O,data,lessons,maphtml,places):
  (O/'flashcards.json').write_text(json.dumps(flash,ensure_ascii=False),'utf-8')
  (O/'search-index.json').write_text(json.dumps(search,ensure_ascii=False),'utf-8')
  (O/'creeds.json').write_text(json.dumps({k:markable(docs[k]['sections'][0]['html'],f'original:{k}:1')for k in ['apostles','nicene','athanasian']},ensure_ascii=False),'utf-8')
- (R/'qa/v3-build-report.json').write_text(json.dumps({'edition':EDITION,'pages':len(list(O.glob('*.html'))),'lessons':52,'questions':129,'deep_lessons':len(deep),'deep_analysis_characters':sum(len(json.dumps(d,ensure_ascii=False))for d in deep.values()),'source_units':232,'rendering':'All text in static HTML; CSS content-visibility for offscreen sections; no wheel/touch interception.'},ensure_ascii=False,indent=2),'utf-8')
- print(f'V3: {len(deep)}/52 deep lessons, 232 immutable original units, {len(list(O.glob("*.html")))} pages.')
+ (R/'qa/v4-build-report.json').write_text(json.dumps({'edition':EDITION,'pages':len(list(O.glob('*.html'))),'lessons':52,'questions':129,'deep_lessons':len(deep),'deep_analysis_characters':sum(len(json.dumps(d,ensure_ascii=False))for d in deep.values()),'source_units':232,'rendering':'All text in static HTML; CSS content-visibility for offscreen sections; no wheel/touch interception.'},ensure_ascii=False,indent=2),'utf-8')
+ print(f'V4: {len(deep)}/52 deep lessons, 232 immutable original units, {len(list(O.glob("*.html")))} pages.')

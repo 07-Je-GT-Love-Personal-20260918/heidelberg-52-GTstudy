@@ -20,5 +20,9 @@
   "limits": [
     "External Bible page depends on network and publisher layout; no local Bible text stored.",
     "No fixed frame-rate claim or physical-device certification."
-  ]
+  ],
+  "clean_view": true,
+  "correct_book_and_version_validated": true,
+  "observed_verses": 5,
+  "book_parameter_regression_fixed": true
 }

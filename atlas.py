@@ -71,8 +71,8 @@ def atlas_html(root,icon):
         <div class="atlas-workbench"><figure>{map_svg(r,geo)}<figcaption>教学底图 · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth 1:110m</a>。{E(r['boundary'])}</figcaption></figure>
         <div class="atlas-locations" aria-label="地点、文化与解读">{''.join(cards)}</div></div></section>''')
     transcript=''.join(f'<li><strong>{E(r["title"])}</strong>：{E(r["answer"])}</li>' for r in routes)
-    return f'''<section class="atlas-hero" id="geography"><div class="eyebrow">GTSTUDY FIELD ATLAS · 历史与文化</div><h1>把信仰放回<br>真实的地点与时代</h1><p>四条线索，从福音发生的地方，到教会如何说清并传授所信。先读教学图，再按需查看现代街道与航拍。</p>
-    <div class="atlas-stats"><span><b>4</b> 张区域图</span><span><b>{sum(len(r['places']) for r in routes)}</b> 个场景点</span><span><b>3</b> 在线地图服务</span><span>教学图不请求外部地图</span></div>
+    return f'''<section class="atlas-hero" id="geography"><div class="eyebrow">GTSTUDY FIELD ATLAS · 历史与文化</div><h1>把信仰放回<br>真实的地点与时代</h1><p>五条线索，从福音发生的地方，到教会如何说清并传授所信。先读教学图，再按需查看现代街道与航拍。</p>
+    <div class="atlas-stats"><span><b>5</b> 张区域图</span><span><b>{sum(len(r['places']) for r in routes)}</b> 个场景点</span><span><b>3</b> 在线地图服务</span><span>教学图不请求外部地图</span></div>
     <nav class="atlas-nav" aria-label="图册目录">{nav}<a href="history.html#history">{icon('clock')}总时间线</a><a href="#atlas-video">{icon('brain')}动画短片</a></nav></section>
     {''.join(sections)}
     <section class="reading-section atlas-media" id="atlas-video"><div class="eyebrow">MOTION ATLAS · 32 秒</div><h2>四个画面，记住两条历史线</h2>

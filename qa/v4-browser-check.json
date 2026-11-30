@@ -1,0 +1,24 @@
+{
+  "checked": "2026-11-30",
+  "scripture_cases": 5,
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "page_overflow": false,
+  "reader_overflow": false,
+  "iframe_version": "rcuv / 和合本2010",
+  "observed_passage": "希伯来书2:14–18 / 简体5节均显示",
+  "keyboard_repeat_trigger_closes": true,
+  "reference_remains_above_panel": true,
+  "lab_expanded_details": 3,
+  "console_errors": [],
+  "limits": [
+    "External Bible page depends on network and publisher layout; no local Bible text stored.",
+    "No fixed frame-rate claim or physical-device certification."
+  ]
+}

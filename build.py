@@ -72,3 +72,6 @@ if (R/'qa/source-audit.json').exists():shutil.copyfile(R/'qa/source-audit.json',
 print('Built 57 HTML pages; 52 lessons; 129 questions; 232 source units.')
 from edition_v2 import upgrade
 upgrade(R,O,data,lessons,maphtml,places)
+
+from scripture import upgrade_scripture
+upgrade_scripture(R)

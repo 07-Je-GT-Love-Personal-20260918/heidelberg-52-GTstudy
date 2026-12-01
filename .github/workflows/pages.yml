@@ -7,6 +7,8 @@ on:
       - 'build.py'
       - 'edition_v2.py'
       - 'edition_v5.py'
+      - 'edition_v6.py'
+      - 'icons_v6.py'
       - 'atlas*'
       - 'scripture*'
       - 'reader*'

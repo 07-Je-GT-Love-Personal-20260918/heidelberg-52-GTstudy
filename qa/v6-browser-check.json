@@ -1,0 +1,56 @@
+{
+  "edition": "heidelberg-52-20261201-v6-GTstudy",
+  "baseline": "8e38d77",
+  "date": "2026-12-01",
+  "browser": "CUA embedded Chromium",
+  "responsive": {
+    "all_52_lessons": {
+      "width": 320,
+      "five_steps_present": true,
+      "review_closed_initially": true,
+      "failures": []
+    },
+    "representative_pages": [
+      "day-23.html",
+      "index.html",
+      "overview.html",
+      "forms.html",
+      "atlas.html",
+      "library.html",
+      "reader-athanasian.html",
+      "memory.html"
+    ],
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "horizontal_overflow": false
+  },
+  "interactions": [
+    "Phone lesson path anchors navigate to step sections.",
+    "Review fold opened; five modes clicked without horizontal overflow.",
+    "Recall answer revealed and closed.",
+    "Lesson note field opened, input accepted, test text cleared.",
+    "Core preset mark saved; review concealed and revealed exact excerpt; test record deleted.",
+    "Annotation title retains day23 lesson after h1 restructure.",
+    "Night mode toggled at320 with no horizontal overflow.",
+    "Three-level TOC opens5 groups+52 lessons; collapsed and drawer closed.",
+    "Final320px day23 number remains23 on one line.",
+    "One bundled stylesheet observed in browser."
+  ],
+  "limits": [
+    "Browser viewport simulation, not a physical device fleet.",
+    "No universal frame-rate claim.",
+    "External online maps and scripture depend on network."
+  ],
+  "final_visual_check": {
+    "atlas_phone_320": "Hero, stats and route directory restyled; screenshot inspected; no overflow.",
+    "homepage_desktop_1440": "Screenshot inspected; local outline, five course groups and reading routes visible.",
+    "night_mode_320": "Screenshot inspected; day number wrap corrected after observation.",
+    "css_bundle": "Single stylesheet observed on page."
+  }
+}

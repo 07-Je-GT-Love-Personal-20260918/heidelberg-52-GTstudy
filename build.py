@@ -76,5 +76,11 @@ upgrade(R,O,data,lessons,maphtml,places)
 from edition_v5 import upgrade as upgrade_v5
 upgrade_v5(R)
 
+from edition_v6 import upgrade as upgrade_v6
+upgrade_v6(R)
+
 from scripture import upgrade_scripture
 upgrade_scripture(R)
+
+from edition_v6 import bundle_styles
+bundle_styles(R)

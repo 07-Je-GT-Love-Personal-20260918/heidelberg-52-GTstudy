@@ -45,4 +45,4 @@ def upgrade_scripture(root):
   parser=Linker();parser.feed(p.read_text(encoding='utf8'));html=''.join(parser.out).replace('</head>','<link rel="stylesheet" href="scripture.css"><script src="scripture.js" defer></script></head>')
   p.write_text(html,encoding='utf8');rows.append({'page':p.name,'linked':parser.count})
  for name in ['scripture.css','scripture.js']:(root/'dist'/name).write_bytes((root/name).read_bytes())
- (root/'qa/v5-scripture-coverage.json').write_text(json.dumps({'method':'Text-node transformation in main, preserving words; explicit Chinese book names with chapter/verse. Existing links and code excluded.','pages':rows,'total':sum(x['linked']for x in rows)},ensure_ascii=False,indent=2),encoding='utf8')
+ (root/'qa/v6-scripture-coverage.json').write_text(json.dumps({'method':'Text-node transformation in main, preserving words; explicit Chinese book names with chapter/verse. Existing links and code excluded.','pages':rows,'total':sum(x['linked']for x in rows)},ensure_ascii=False,indent=2),encoding='utf8')

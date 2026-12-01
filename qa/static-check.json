@@ -1,7 +1,8 @@
 {
   "pages": 64,
-  "local_links_checked": 22112,
+  "local_links_checked": 27000,
   "source_units_checked": 232,
+  "lesson_source_units_checked": 129,
   "errors": [],
   "note": "Browser responsive and interaction tests are recorded separately."
 }

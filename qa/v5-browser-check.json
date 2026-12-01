@@ -53,5 +53,10 @@
     "issue": "Atlas module memory map was nested in title flex column, narrowing320px layout.",
     "resolution": "Insert map after top-level section header and enforce full width; full-title mode single column below380px.",
     "verified": "320px atlas memory map spans280.8px with12px page gutters; repeated switching twice; no overflow.1440px day23 screenshot visually checked."
+  },
+  "production_browser_check": {
+    "vercel": "V5 public domain opened compass page without login gate.",
+    "pages": "V5 homepage footer and61 maps verified.",
+    "surge": "Final mobile atlas full-width cards verified."
   }
 }

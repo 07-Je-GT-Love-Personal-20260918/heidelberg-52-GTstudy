@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-01",
+  "target_repository": "07-Je-GT-Love-Personal-20260918/heidelberg-52-GTstudy",
+  "baseline": "1e199cab1c9c4c8903a85852d506623b30c26504",
+  "grok_repository_read_only": true,
+  "grok_head_observed": "954701a1a8ea0240ad72b43071afda6a06902a8a",
+  "grok_writes_performed": false,
+  "basis": "Tracked GT V4 files; new authored overlay and modules. No GROK source copied."
+}

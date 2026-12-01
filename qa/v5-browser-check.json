@@ -1,0 +1,52 @@
+{
+  "edition": "heidelberg-52-20261201-v5-GTstudy",
+  "date": "2026-12-01",
+  "browser": "CUA in-app Chromium; simulated viewport sizes",
+  "responsive": [
+    {
+      "page": "day-23.html",
+      "widths": [
+        320,
+        390,
+        768,
+        1024,
+        1440,
+        1920
+      ],
+      "horizontal_overflow": false
+    },
+    {
+      "pages": [
+        "index.html",
+        "atlas.html",
+        "compass.html",
+        "forms.html",
+        "library.html",
+        "reader-athanasian.html",
+        "memory.html"
+      ],
+      "widths": [
+        320,
+        768,
+        1440
+      ],
+      "horizontal_overflow": false,
+      "provenance_is_last_main_child": true
+    }
+  ],
+  "interactions": {
+    "five_memory_modes": "Each mode clicked on day23; full six cards, triad, covenant, keyword core text observed.",
+    "master_map_expansion": "52 detail cards open in full-title mode at320; no horizontal overflow.",
+    "directory_depth": "Level3:5 groups+52 lessons open. Level1:0 groups open.",
+    "notes": "Created core preset mark, filtered focus, review mode concealed then revealed exact excerpt, deleted test record.",
+    "scripture": "Romans3:21-28 rcuv response observed, second click closed reader.",
+    "navigation": "Bottom reached page end; top returned scrollY0.",
+    "footer": "Provenance details expandable, original footnotes retained."
+  },
+  "limits": [
+    "Viewport simulation is not a physical-device fleet test.",
+    "Back/forward uses browser history; not separately exercised in this run.",
+    "Online map providers and Bible API depend on external network.",
+    "No universal FPS guarantee; native scrolling retained."
+  ]
+}

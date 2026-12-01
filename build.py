@@ -73,5 +73,8 @@ print('Built 57 HTML pages; 52 lessons; 129 questions; 232 source units.')
 from edition_v2 import upgrade
 upgrade(R,O,data,lessons,maphtml,places)
 
+from edition_v5 import upgrade as upgrade_v5
+upgrade_v5(R)
+
 from scripture import upgrade_scripture
 upgrade_scripture(R)

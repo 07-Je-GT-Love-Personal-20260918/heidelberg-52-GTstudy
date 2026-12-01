@@ -48,5 +48,10 @@
     "Back/forward uses browser history; not separately exercised in this run.",
     "Online map providers and Bible API depend on external network.",
     "No universal FPS guarantee; native scrolling retained."
-  ]
+  ],
+  "final_layout_fix": {
+    "issue": "Atlas module memory map was nested in title flex column, narrowing320px layout.",
+    "resolution": "Insert map after top-level section header and enforce full width; full-title mode single column below380px.",
+    "verified": "320px atlas memory map spans280.8px with12px page gutters; repeated switching twice; no overflow.1440px day23 screenshot visually checked."
+  }
 }

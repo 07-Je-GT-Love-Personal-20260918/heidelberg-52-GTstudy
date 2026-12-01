@@ -62,7 +62,9 @@ def upgrade(root):
    if route:
     nodes=[{'label':'核心问题','icon':'question','text':route['question']},{'label':'故事线索','icon':'arrow','text':' → '.join(route['flow'])},{'label':'神学核心','icon':'cross','text':route['answer']},{'label':'文化与回应','icon':'leaf','text':'；'.join(p[0]+'：'+p[3]+'。'+p[6] for p in route['places'])}]
    key=section.get('id',f'module-{len(main.select(".memory-map-v5"))}')
-   h.parent.insert_after(BeautifulSoup(memory_map(key,h.get_text(' ',strip=True),nodes),'html.parser')) if h.parent.get('class')==['section-title'] else h.insert_after(BeautifulSoup(memory_map(key,h.get_text(' ',strip=True),nodes),'html.parser'))
+   anchor=h
+   while anchor.parent is not section:anchor=anchor.parent
+   anchor.insert_after(BeautifulSoup(memory_map(key,h.get_text(' ',strip=True),nodes),'html.parser'))
   if path.name in ('index.html','memory.html'):
    nodes=[{'label':f'{int(l["n"]):02} '+l['title'].split('：')[0][:7],'fullLabel':f'主日{l["n"]} · '+l['title'],'icon':'shield'if int(l['n'])<5 else 'cross'if int(l['n'])<32 else 'leaf','text':deep[int(l['n'])]['memory'],'url':f'day-{int(l["n"]):02}.html'}for l in lessons]
    atlas=BeautifulSoup(memory_map('all-days','52主日 · 一张图记住全书',nodes,'intro'),'html.parser')

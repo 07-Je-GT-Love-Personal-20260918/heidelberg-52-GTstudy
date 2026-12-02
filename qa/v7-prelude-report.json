@@ -1,0 +1,265 @@
+{
+  "pages": {
+    "atlas.html": {
+      "memory_maps": 7,
+      "provenance_blocks": 6
+    },
+    "bridge.html": {
+      "memory_maps": 14,
+      "provenance_blocks": 0
+    },
+    "compass.html": {
+      "memory_maps": 3,
+      "provenance_blocks": 0
+    },
+    "day-01.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-02.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-03.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-04.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-05.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-06.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-07.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-08.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-09.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-10.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-11.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-12.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-13.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-14.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-15.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-16.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-17.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-18.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-19.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-20.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-21.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-22.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-23.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-24.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-25.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-26.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-27.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-28.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-29.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-30.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-31.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-32.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-33.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-34.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-35.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-36.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-37.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-38.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-39.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-40.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-41.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-42.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-43.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-44.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-45.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-46.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-47.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-48.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-49.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-50.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-51.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "day-52.html": {
+      "memory_maps": 1,
+      "provenance_blocks": 3
+    },
+    "forms.html": {
+      "memory_maps": 3,
+      "provenance_blocks": 4
+    },
+    "history.html": {
+      "memory_maps": 0,
+      "provenance_blocks": 1
+    },
+    "index.html": {
+      "memory_maps": 61,
+      "provenance_blocks": 105
+    },
+    "lab.html": {
+      "memory_maps": 4,
+      "provenance_blocks": 0
+    },
+    "library.html": {
+      "memory_maps": 0,
+      "provenance_blocks": 155
+    },
+    "memory.html": {
+      "memory_maps": 2,
+      "provenance_blocks": 0
+    },
+    "overview.html": {
+      "memory_maps": 3,
+      "provenance_blocks": 0
+    },
+    "reader-apostles.html": {
+      "memory_maps": 0,
+      "provenance_blocks": 2
+    },
+    "reader-athanasian.html": {
+      "memory_maps": 0,
+      "provenance_blocks": 2
+    },
+    "reader-nicene.html": {
+      "memory_maps": 0,
+      "provenance_blocks": 2
+    }
+  },
+  "maps_total": 149
+}

@@ -122,14 +122,14 @@ def upgrade(root):
    if found:a['href']=found+'#'+u.fragment
   (out/name).write_text(str(s),encoding='utf8')
  for f in ['reader-v6.css','reader-v6.js']:shutil.copyfile(root/f,out/f)
- (root/'qa/v6-build-report.json').write_text(json.dumps({'edition':'heidelberg-52-20261201-v6-GTstudy','pages':len(soups),'lessons':52,'lesson_steps':5,'homepage_bytes_before':initial_index_bytes,'homepage_bytes_after':(out/'index.html').stat().st_size,'policy':'No original wording or annotation keys changed; source library preserves all232 units. All52 lessons have dedicated static pages.'},indent=2),encoding='utf8')
+ (root/'qa/v7-foundation-report.json').write_text(json.dumps({'edition':'heidelberg-52-20261202-v7-GTstudy','pages':len(soups),'lessons':52,'lesson_steps':5,'homepage_bytes_before':initial_index_bytes,'homepage_bytes_after':(out/'index.html').stat().st_size,'policy':'No original wording or annotation keys changed; source library preserves all232 units. All52 lessons have dedicated static pages.'},indent=2),encoding='utf8')
 
 def bundle_styles(root):
  """Preserve the cascade byte-for-byte, serve five style files with one request."""
- out=root/'dist';files=['reader.css','reader-v3.css','reader-v5.css','reader-v6.css','scripture.css']
- (out/'reader-bundle-v6.css').write_text('\n'.join((out/f).read_text(encoding='utf8') for f in files),encoding='utf8')
+ out=root/'dist';files=['reader.css','reader-v3.css','reader-v5.css','reader-v6.css','reader-v7.css','scripture.css']
+ (out/'reader-bundle-v7.css').write_text('\n'.join((out/f).read_text(encoding='utf8') for f in files),encoding='utf8')
  for p in out.glob('*.html'):
   s=BS(p.read_text(encoding='utf8'),'html.parser');links=s.select('link[rel=stylesheet]')
-  links[0]['href']='reader-bundle-v6.css'
+  links[0]['href']='reader-bundle-v7.css'
   for link in links[1:]:link.decompose()
   p.write_text(str(s),encoding='utf8')

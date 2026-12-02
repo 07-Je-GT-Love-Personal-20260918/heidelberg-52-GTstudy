@@ -79,6 +79,9 @@ upgrade_v5(R)
 from edition_v6 import upgrade as upgrade_v6
 upgrade_v6(R)
 
+from edition_v7 import upgrade as upgrade_v7
+upgrade_v7(R)
+
 from scripture import upgrade_scripture
 upgrade_scripture(R)
 

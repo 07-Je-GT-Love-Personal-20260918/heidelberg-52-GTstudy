@@ -1,0 +1,49 @@
+{
+  "edition": "heidelberg-52-20261202-v7-GTstudy",
+  "date": "2026-12-02",
+  "browser": "CUA embedded Chromium; viewport simulation",
+  "responsive": {
+    "bridge_page_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "bridge_overflow": false,
+    "eight_page_types_six_sizes": 48,
+    "representative_pages": [
+      "index",
+      "day23",
+      "atlas",
+      "forms",
+      "overview",
+      "library",
+      "memory",
+      "reader-nicene"
+    ],
+    "failures": [],
+    "all52lesson_coordinates": {
+      "width": 320,
+      "opened_each": true,
+      "scripture_links_present": true,
+      "five_steps_preserved": true,
+      "failures": []
+    }
+  },
+  "interactions": [
+    "All12 bridge selectors leave exactly1 panel visible and highlight4–15 related days.",
+    "Manual demo advanced to2/12 and paused successfully.",
+    "Reduced-motion setting prevents demo; explanatory status observed, preference restored.",
+    "Night mode390px: no horizontal overflow; restored.",
+    "Bridge core mark saved, page reloaded, correct topic label retained, test record deleted.",
+    "New bridge phrase search returns exact bridge with contextual excerpt.",
+    "Bridge-signs recall details opened390px, answer and layout visually inspected.",
+    "Source/version details remain last inmain across48 page/size tests."
+  ],
+  "limitations": [
+    "Simulated screens, not a physical device fleet or universal FPS guarantee.",
+    "External scripture and real maps depend on network."
+  ]
+}

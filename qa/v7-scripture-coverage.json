@@ -1,0 +1,266 @@
+{
+  "method": "Text-node transformation in main, preserving words; explicit Chinese book names with chapter/verse. Existing links and code excluded.",
+  "pages": [
+    {
+      "page": "atlas.html",
+      "linked": 22
+    },
+    {
+      "page": "bridge.html",
+      "linked": 104
+    },
+    {
+      "page": "compass.html",
+      "linked": 4
+    },
+    {
+      "page": "day-01.html",
+      "linked": 40
+    },
+    {
+      "page": "day-02.html",
+      "linked": 24
+    },
+    {
+      "page": "day-03.html",
+      "linked": 24
+    },
+    {
+      "page": "day-04.html",
+      "linked": 37
+    },
+    {
+      "page": "day-05.html",
+      "linked": 33
+    },
+    {
+      "page": "day-06.html",
+      "linked": 43
+    },
+    {
+      "page": "day-07.html",
+      "linked": 33
+    },
+    {
+      "page": "day-08.html",
+      "linked": 25
+    },
+    {
+      "page": "day-09.html",
+      "linked": 34
+    },
+    {
+      "page": "day-10.html",
+      "linked": 33
+    },
+    {
+      "page": "day-11.html",
+      "linked": 21
+    },
+    {
+      "page": "day-12.html",
+      "linked": 47
+    },
+    {
+      "page": "day-13.html",
+      "linked": 22
+    },
+    {
+      "page": "day-14.html",
+      "linked": 34
+    },
+    {
+      "page": "day-15.html",
+      "linked": 37
+    },
+    {
+      "page": "day-16.html",
+      "linked": 33
+    },
+    {
+      "page": "day-17.html",
+      "linked": 20
+    },
+    {
+      "page": "day-18.html",
+      "linked": 44
+    },
+    {
+      "page": "day-19.html",
+      "linked": 28
+    },
+    {
+      "page": "day-20.html",
+      "linked": 25
+    },
+    {
+      "page": "day-21.html",
+      "linked": 49
+    },
+    {
+      "page": "day-22.html",
+      "linked": 22
+    },
+    {
+      "page": "day-23.html",
+      "linked": 36
+    },
+    {
+      "page": "day-24.html",
+      "linked": 19
+    },
+    {
+      "page": "day-25.html",
+      "linked": 28
+    },
+    {
+      "page": "day-26.html",
+      "linked": 34
+    },
+    {
+      "page": "day-27.html",
+      "linked": 32
+    },
+    {
+      "page": "day-28.html",
+      "linked": 31
+    },
+    {
+      "page": "day-29.html",
+      "linked": 23
+    },
+    {
+      "page": "day-30.html",
+      "linked": 29
+    },
+    {
+      "page": "day-31.html",
+      "linked": 21
+    },
+    {
+      "page": "day-32.html",
+      "linked": 27
+    },
+    {
+      "page": "day-33.html",
+      "linked": 35
+    },
+    {
+      "page": "day-34.html",
+      "linked": 52
+    },
+    {
+      "page": "day-35.html",
+      "linked": 27
+    },
+    {
+      "page": "day-36.html",
+      "linked": 28
+    },
+    {
+      "page": "day-37.html",
+      "linked": 25
+    },
+    {
+      "page": "day-38.html",
+      "linked": 32
+    },
+    {
+      "page": "day-39.html",
+      "linked": 24
+    },
+    {
+      "page": "day-40.html",
+      "linked": 42
+    },
+    {
+      "page": "day-41.html",
+      "linked": 20
+    },
+    {
+      "page": "day-42.html",
+      "linked": 30
+    },
+    {
+      "page": "day-43.html",
+      "linked": 23
+    },
+    {
+      "page": "day-44.html",
+      "linked": 26
+    },
+    {
+      "page": "day-45.html",
+      "linked": 37
+    },
+    {
+      "page": "day-46.html",
+      "linked": 16
+    },
+    {
+      "page": "day-47.html",
+      "linked": 22
+    },
+    {
+      "page": "day-48.html",
+      "linked": 23
+    },
+    {
+      "page": "day-49.html",
+      "linked": 18
+    },
+    {
+      "page": "day-50.html",
+      "linked": 25
+    },
+    {
+      "page": "day-51.html",
+      "linked": 16
+    },
+    {
+      "page": "day-52.html",
+      "linked": 35
+    },
+    {
+      "page": "forms.html",
+      "linked": 0
+    },
+    {
+      "page": "history.html",
+      "linked": 1
+    },
+    {
+      "page": "index.html",
+      "linked": 0
+    },
+    {
+      "page": "lab.html",
+      "linked": 10
+    },
+    {
+      "page": "library.html",
+      "linked": 2089
+    },
+    {
+      "page": "memory.html",
+      "linked": 0
+    },
+    {
+      "page": "overview.html",
+      "linked": 16
+    },
+    {
+      "page": "reader-apostles.html",
+      "linked": 0
+    },
+    {
+      "page": "reader-athanasian.html",
+      "linked": 0
+    },
+    {
+      "page": "reader-nicene.html",
+      "linked": 0
+    }
+  ],
+  "total": 3790
+}

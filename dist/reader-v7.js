@@ -1,0 +1,8 @@
+(()=>{'use strict';
+const buttons=[...document.querySelectorAll('[data-bridge]')],panels=[...document.querySelectorAll('[data-bridge-panel]')],days=[...document.querySelectorAll('[data-bridge-days]')];let active=0,timer=null;
+function show(index){active=index;const id=buttons[index].dataset.bridge;buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));panels.forEach(p=>p.hidden=p.dataset.bridgePanel!==id);let count=0;days.forEach(a=>{const related=a.dataset.bridgeDays.split(' ').includes(id);a.classList.toggle('is-related',related);if(related)count++});const status=document.querySelector('#bridge-status');if(status)status.textContent=(index+1)+' / '+buttons.length+' · '+count+'个相关主日；蓝色数字可进入完整论证。'}
+function stop(){clearInterval(timer);timer=null;const b=document.querySelector('[data-bridge-play]');if(b){b.textContent='逐步演示';b.setAttribute('aria-pressed','false')}}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{stop();show(i)}));if(buttons.length)show(0);
+document.querySelector('[data-bridge-play]')?.addEventListener('click',e=>{if(timer){stop();return}if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.dataset.motion==='off'){document.querySelector('#bridge-status').textContent='减少动效已启用，请逐项点选。';return}e.currentTarget.textContent='暂停演示';e.currentTarget.setAttribute('aria-pressed','true');timer=setInterval(()=>{if(document.hidden||document.documentElement.dataset.motion==='off'){stop();return}show((active+1)%buttons.length)},3500)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});addEventListener('pagehide',stop);
+})();

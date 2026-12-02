@@ -1,0 +1,12 @@
+.git/
+.vercel/
+.netlify/
+node_modules/
+__pycache__/
+qa/reference-sites/
+qa/baseline/
+qa/*.zip
+qa/*.png
+qa/*.pdf
+.env*
+*.log

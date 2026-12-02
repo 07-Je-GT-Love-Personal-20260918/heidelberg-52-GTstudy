@@ -23,6 +23,8 @@ for p in R.rglob('*'):
 assert len(soups['index.html'].select('.course-row'))==52
 assert sum(len(soups[f'day-{n:02}.html'].select('.lesson .source-unit'))for n in range(1,53))==129
 assert all(len(soups[f'day-{n:02}.html'].select('.lesson-step'))==5 for n in range(1,53))
+assert len(soups['bridge.html'].select('.bridge-case'))==12
+assert all(len(soups[f'day-{n:02}.html'].select('.lesson-coordinate'))==1 for n in range(1,53))
 source_data=json.loads((R/'content/fulltexts.json').read_text(encoding='utf-8'))
 source_checked=0
 lesson_source_checked=0

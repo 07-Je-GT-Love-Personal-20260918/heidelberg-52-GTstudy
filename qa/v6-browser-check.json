@@ -52,5 +52,14 @@
     "homepage_desktop_1440": "Screenshot inspected; local outline, five course groups and reading routes visible.",
     "night_mode_320": "Screenshot inspected; day number wrap corrected after observation.",
     "css_bundle": "Single stylesheet observed on page."
+  },
+  "public_verification_date": "2026-12-02",
+  "public_verification": {
+    "vercel_domain": "heidelberg-52-20261201-v6-gtstudy.vercel.app",
+    "opened_without_login": true,
+    "home_to_day01": "Passed, five step headings observed.",
+    "back_and_forward_rail": "Passed, homepage then day01 observed.",
+    "pages_workflow_id": 46680841714,
+    "resources_matching_all_three_sites": 117
   }
 }

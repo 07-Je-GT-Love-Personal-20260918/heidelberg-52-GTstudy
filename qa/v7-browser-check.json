@@ -45,5 +45,16 @@
   "limitations": [
     "Simulated screens, not a physical device fleet or universal FPS guarantee.",
     "External scripture and real maps depend on network."
-  ]
+  ],
+  "public_verification": {
+    "date": "2026-12-03",
+    "resources_checked": 126,
+    "matches_local": 126,
+    "pages_run": 46919612686,
+    "vercel_deployment": "dpl_2DifVJVBn4rYENuDyMQfq3p7dqyw",
+    "browser_observed": [
+      "Public Vercel homepage and bridge navigation loaded without login.",
+      "Signs topic selected10/12;6related days;active navigation correct;no horizontal overflow;visual layout inspected."
+    ]
+  }
 }

@@ -1,12 +1,12 @@
 {
-  "edition": "heidelberg-52-20261201-v6-GTstudy",
-  "version": "6.0.0",
-  "checked_utc": "2026-12-02T00:55:01.566654+00:00",
+  "edition": "heidelberg-52-20261202-v7-GTstudy",
+  "version": "7.0.0",
+  "checked_utc": "2026-12-03T05:29:05.565262+00:00",
   "repository": "https://github.com/07-Je-GT-Love-Personal-20260918/heidelberg-52-GTstudy",
   "urls": {
     "githubPages": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/",
-    "surge": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/",
-    "vercel": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/"
+    "surge": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/",
+    "vercel": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/"
   },
   "results": [
     {
@@ -15,7 +15,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/index.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "5885b9a80f356b7642797ba71a797101defb97247a766964dc34ccc9ddc2d31e"
+      "sha256": "f11b97b63a17e8ca77f7a4240b4b74bc533908576df57a72cb765ec359c238e4"
     },
     {
       "platform": "githubPages",
@@ -23,7 +23,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/day-01.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "1d4c8be073f9ba824c57987b21c79521ecddcdd5cae264178c7110a86edeb499"
+      "sha256": "a88405b2e365235a09f34e7d28fd35323a493d49f3b0fe3098511b26d204ad4b"
     },
     {
       "platform": "githubPages",
@@ -31,7 +31,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/day-23.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "95abfb8c53cc4fea895a40acc1f947ff03fdab74fefee231840b812232d9f177"
+      "sha256": "ab4197133fdffbca510c0da0603296a3b1edaa7efefe5a85446c44d0611d18db"
     },
     {
       "platform": "githubPages",
@@ -39,7 +39,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/day-27.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "0b7b9b1e4006b2c756d5fa2c04dd21dc5b26a7abf3fb61db9d48a93cb364a51c"
+      "sha256": "1dace1293c1986d609c2b95525c4f0e224c7da1431b368802158ecc6a1a3c42d"
     },
     {
       "platform": "githubPages",
@@ -47,7 +47,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/day-52.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "f181f5616c32f12c2872e59997d4c6f9fc649956f8fe4875a0c0b93466f9977b"
+      "sha256": "b90dae1b4dc79c89952b2a4052b268f38b1ec754688f4dc77e604d92ec82139e"
     },
     {
       "platform": "githubPages",
@@ -55,7 +55,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-apostles.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "d9c02bdd455f82634c06b4be7875e8fcb67ec5f3bd73f259d5fb288f56f7a0d1"
+      "sha256": "3c7d137db40917378dabca659ad84c37a6aa95d3b374d60bce9e5c481ab45b7a"
     },
     {
       "platform": "githubPages",
@@ -63,7 +63,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-nicene.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "ae1388cdde0429ba2bf3e6d7292185c5ae4e93b5c006052423a400f983b3e0a8"
+      "sha256": "969481cd51dfe5339f0b831c79756355f9bf9fb42fef705f0484e7ca9a1e916a"
     },
     {
       "platform": "githubPages",
@@ -71,7 +71,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-athanasian.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "3393e0dc224c831ec957fdf83cff299427eb2eb6072f41a0307a332b3fdbf0ab"
+      "sha256": "a6ca1ee7789f77ea6501f17ba29293c9035ae7c436deb27c26b32c19b2ac9407"
     },
     {
       "platform": "githubPages",
@@ -79,7 +79,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/library.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "19bbd1adbc1c6472cde1b94968463397d69aa8bce6829915da92654819b82ee8"
+      "sha256": "23281532fad680cb7d55391702889b0c5a5741dd8c0980afdd14c94d14d7d7b9"
     },
     {
       "platform": "githubPages",
@@ -87,7 +87,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/overview.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "16675b353d213a45c1164a0dd6908c0e5688d5fe7514707d7c876808e8e97bdf"
+      "sha256": "366f4f2f085a1e4f72e8c19c533ca75ebb33b8f7980c7f4710c2dc68aaac43dc"
     },
     {
       "platform": "githubPages",
@@ -95,7 +95,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/history.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "e2a476ca0e52a42774dac7a5c9717785dd3bf8e93fec20c4b190b6e819a9cfb1"
+      "sha256": "4c802b584167dc030f76ee48078c89fa206da0068aef3efbfac26fe7484238aa"
     },
     {
       "platform": "githubPages",
@@ -103,7 +103,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/forms.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "371babaa388c514d7c5cae1ec8fdf203b077363763a6c01985b5a5af09b07b0c"
+      "sha256": "95b7bf067e10094dc01e4fdb40d9e83ffbfbce19f7ee7ae44d0d38e1809ef2db"
     },
     {
       "platform": "githubPages",
@@ -111,7 +111,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/memory.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "fd34bb1125f838855bc664c29e9ba2c2c922c91812dd70747aa368759ba73847"
+      "sha256": "597c3a9920db447189f02d92218d90385826d8cbf8a82e57ec2e72d93eb465dd"
     },
     {
       "platform": "githubPages",
@@ -127,7 +127,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "f519585a223c8bba721d1817f8f84e88e3a75aea5e27ccd4b96e5461ecb3a880"
+      "sha256": "f2fdc5f425a04105a648ebda0e31fbf2221a0eed6c0a9bbc3a905e61946cff0d"
     },
     {
       "platform": "githubPages",
@@ -143,7 +143,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/annotations.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "dfc958d0cc97055639c09b5d3ed24ff5fcb2ecb3adbee5135dfa5cb26db134c1"
+      "sha256": "3f116ccce89eaf09ef6c00ed543bf8a3de367eacaa3a1a76514cbac356493144"
     },
     {
       "platform": "githubPages",
@@ -199,7 +199,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/search-index.json",
       "status": 200,
       "matches_local": true,
-      "sha256": "938ef0c2af98627954c69766f5663a31bc7e00dc8cbcfd98870696fb8c4c7c17"
+      "sha256": "84425dec7e9c25aba76a90d76be307efbd95e4ca9da650a0715a7916a8b123d7"
     },
     {
       "platform": "githubPages",
@@ -215,7 +215,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/atlas.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "7a65bdfa18e54c22708e78dacc7291744a1387d785d7efa59fd22fb966704945"
+      "sha256": "c29589780c8a4c46f3e2caed0b625ca03dfcff25490aac2fca0ee1e81511e488"
     },
     {
       "platform": "githubPages",
@@ -255,7 +255,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/lab.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "b476e0ab24738cbd50feafe204fb118c22c9d5e21fa5393da39fd1baa54f8644"
+      "sha256": "cd95000859fdb587d0a0795e9077ac0f095e33964f4a23e75930afbb82a1c940"
     },
     {
       "platform": "githubPages",
@@ -295,7 +295,7 @@
       "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/compass.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "fc4349e1dd542027d46a6ce8c40ddefc95b76d57d814f2e25b3e019aded85e4a"
+      "sha256": "afc95575a52baa3f2e40b33ba02f1fb0a843ff6256876a6ebf1737a1643c1b76"
     },
     {
       "platform": "githubPages",
@@ -315,120 +315,144 @@
     },
     {
       "platform": "githubPages",
-      "file": "reader-bundle-v6.css",
-      "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-bundle-v6.css",
+      "file": "reader-bundle-v7.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-bundle-v7.css",
       "status": 200,
       "matches_local": true,
-      "sha256": "17b11c0e59e71803a78bba2cdb525711c13f7c67fa481a138d002a5d023ac48d"
+      "sha256": "2cd68dae899dbf8b87c9840d0ae48a2a615af8215d0de75f141529e1910ab2c7"
+    },
+    {
+      "platform": "githubPages",
+      "file": "reader-v7.css",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-v7.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "76b8c461819944020186ddbb0143093e4d4c05fd030c1f0e913626947c637bc2"
+    },
+    {
+      "platform": "githubPages",
+      "file": "reader-v7.js",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/reader-v7.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "70e3813dcbc3ee4df3817d27d1fe53d469adea1688611f40a93bb578e61f76a4"
+    },
+    {
+      "platform": "githubPages",
+      "file": "bridge.html",
+      "url": "https://07-je-gt-love-personal-20260918.github.io/heidelberg-52-GTstudy/bridge.html",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "9b3cb981e6df86d5b5921bfd192c6e4264ffe637010273c920b3dc9cdfbb9a87"
     },
     {
       "platform": "surge",
       "file": "index.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/index.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/index.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "a95a5a830c9ccb59c1289e96809c236fa26263159edecf59c092c322e152059d"
+      "sha256": "e2ed531bf2d3572ecaaed9175249b03c20b05ed2aa1cbdbe1c44edd5c5eeba81"
     },
     {
       "platform": "surge",
       "file": "day-01.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/day-01.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/day-01.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "04fe4e87434dad3c9c827e3fb74b09ec082cc6514a9d636e755274d743db19a3"
+      "sha256": "9c979a23c011f4eb9626604dc99ae2dde5eb1f35ae1e31f9ba8d4853134305da"
     },
     {
       "platform": "surge",
       "file": "day-23.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/day-23.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/day-23.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "e9f68be9fadd90e1209263c597a8b7c1ee8182dda44ff5abb6705df2141a614e"
+      "sha256": "3c74747f2f262cfc25b5470108a65073ea4273da5a7c2f41799c251ff4be9554"
     },
     {
       "platform": "surge",
       "file": "day-27.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/day-27.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/day-27.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "2a7fb7724676785fcdb9f7f2c10e47a642c8e8c8ee4a4ed36936dcf21c71a34b"
+      "sha256": "53dbab3950c49631b53647c5157572a8017cdcd8757085f82c8a3c51991de8c8"
     },
     {
       "platform": "surge",
       "file": "day-52.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/day-52.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/day-52.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "395cdd59acea5e19ec9c544f618efce0ea16e8e5ec5ff5b98e85c8cc223453e3"
+      "sha256": "508452364f28741a2a347a56c2dad2aaabdb81e3e18f9432f5a6d7fdcfffc7a8"
     },
     {
       "platform": "surge",
       "file": "reader-apostles.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-apostles.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-apostles.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "4724bb65f42a5c1a81968332723f42275a312d0849f90299cf3f2999373df8c9"
+      "sha256": "87736a35e8a403df8d1e6538b654b12818fb0ea574a106db6ac15fc0c02779c4"
     },
     {
       "platform": "surge",
       "file": "reader-nicene.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-nicene.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-nicene.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "f799c32370d1f701ec45ae9302f99ea28321439be62bd7eef1af2eb4ea32305b"
+      "sha256": "b7ec9a6dfc7918815f9be23dee6242be73122d4eaf6383a7e2d650718a1b3698"
     },
     {
       "platform": "surge",
       "file": "reader-athanasian.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-athanasian.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-athanasian.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "522b69216d2fd909653a7f1178de134e685f3ed2878f52dc03de0ef241816977"
+      "sha256": "5f2449f25b6abfb5d46431048117a97c4f19cca244a186182951af12da725e2d"
     },
     {
       "platform": "surge",
       "file": "library.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/library.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/library.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "e5833d769ecc3a13c40fabc64911a5d41c2434e8e5837a6e00b0f3ac80820f4a"
+      "sha256": "9dbcb9f41d89b291fe2c80892f7d405f9837c2c251ec4aa2a626b699521ce319"
     },
     {
       "platform": "surge",
       "file": "overview.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/overview.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/overview.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "dc7be1d1114268231c1f93e07520ae818dbbe6fe8079be934f843f403c99a956"
+      "sha256": "1f12dc7b23c81ef435d3f0bc24dac7a25aca2b5396e92dadff56e38c50ccd30b"
     },
     {
       "platform": "surge",
       "file": "history.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/history.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/history.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "ae7e969841a4f9db70dd8e2cc83afa1ac4142bc3348b9aadfe3f7160f539ca45"
+      "sha256": "f3b2a2bc30358b2f9ba73d0c98ec579a2d713f81b8ff5c10e24ab3054e82312d"
     },
     {
       "platform": "surge",
       "file": "forms.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/forms.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/forms.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "f5a9c8668c3b3f428e65d094e37ab18b3276adeee11cb71765dd505417a76794"
+      "sha256": "ada2d126445a2e5aa661f63b06ac46dca71bb918ec73db2e151017095211ff36"
     },
     {
       "platform": "surge",
       "file": "memory.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/memory.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/memory.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "993904afe940b83cb653238e16d3b401d32e09ac1620ada55aaafde9d9063946"
+      "sha256": "5778c28a5b97427eecfc1a5865fa0a297aa7be66575de278aae2df23d32d5b77"
     },
     {
       "platform": "surge",
       "file": "reader.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader.css",
       "status": 200,
       "matches_local": true,
       "sha256": "d1a1ef1b8c0c257030b5a3b056964745572ba7a5c1152e4ef7a06b527360d2ca"
@@ -436,15 +460,15 @@
     {
       "platform": "surge",
       "file": "reader.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "38f30f74594e5c34084e855f58bd9faa1fdc0f2b687d707539203d9fd0bbcb1e"
+      "sha256": "58042d3d8700ec35066772ac9d3c0f27350109fbc0b91361d35295cd45fc33ee"
     },
     {
       "platform": "surge",
       "file": "reader-init.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-init.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-init.js",
       "status": 200,
       "matches_local": true,
       "sha256": "e8e16a48c5902a3958a244dcca8f530ff6d554dd5bc125a9e364d29a4617a373"
@@ -452,15 +476,15 @@
     {
       "platform": "surge",
       "file": "annotations.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/annotations.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/annotations.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "ec7c2170ef87778cf920f22d9816ce101089babedcb15b3c7d378abe2acf0ef6"
+      "sha256": "4b15cec2747a1d209d678769333b0dd8d3c1642305ff6b041cdbd9eebf9338ee"
     },
     {
       "platform": "surge",
       "file": "fulltexts.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/fulltexts.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/fulltexts.json",
       "status": 200,
       "matches_local": true,
       "sha256": "1a1a2f9a3d79dc0f08e38ea53826b87c5aa65e3423dd20ab9ba66826f604f1f0"
@@ -468,7 +492,7 @@
     {
       "platform": "surge",
       "file": "source-audit.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/source-audit.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/source-audit.json",
       "status": 200,
       "matches_local": true,
       "sha256": "c780b0ad08b3a9aecf7692468a361e7635517111bcdf4624d6bf33fb4129a426"
@@ -476,7 +500,7 @@
     {
       "platform": "surge",
       "file": "cci-expansion.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/cci-expansion.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/cci-expansion.json",
       "status": 200,
       "matches_local": true,
       "sha256": "8bfafa4c9ab057b32ef9fee873a3eb4fa45b986d2950e6f5fa02374a4ca349ef"
@@ -484,7 +508,7 @@
     {
       "platform": "surge",
       "file": "places.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/places.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/places.json",
       "status": 200,
       "matches_local": true,
       "sha256": "f17bc90fafabd1c6edda2cfef4fbdf58df0ff265e01d58f2ee59d62ed7e48247"
@@ -492,7 +516,7 @@
     {
       "platform": "surge",
       "file": "creeds.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/creeds.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/creeds.json",
       "status": 200,
       "matches_local": true,
       "sha256": "33ee7538ce1ec64e8ff72675038b2dbee6296d172b29a74c6712fb85054ef43e"
@@ -500,7 +524,7 @@
     {
       "platform": "surge",
       "file": "flashcards.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/flashcards.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/flashcards.json",
       "status": 200,
       "matches_local": true,
       "sha256": "b3d7799e38a3c8b8cf438438b6128ed64980f9025e6b71b6e40f58cf4886de32"
@@ -508,15 +532,15 @@
     {
       "platform": "surge",
       "file": "search-index.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/search-index.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/search-index.json",
       "status": 200,
       "matches_local": true,
-      "sha256": "938ef0c2af98627954c69766f5663a31bc7e00dc8cbcfd98870696fb8c4c7c17"
+      "sha256": "84425dec7e9c25aba76a90d76be307efbd95e4ca9da650a0715a7916a8b123d7"
     },
     {
       "platform": "surge",
       "file": "journey.svg",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/journey.svg",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/journey.svg",
       "status": 200,
       "matches_local": true,
       "sha256": "ec07d59769d00fb8679d2f7ce57b4ddc6f9935fa113e0f23fc00bc9066a7c8d2"
@@ -524,15 +548,15 @@
     {
       "platform": "surge",
       "file": "atlas.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/atlas.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/atlas.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "7067330b5c112c6573f28f3880c7c1807e340ae439e59fce0a4a275abac119e2"
+      "sha256": "1e7c1de43e217004cc701b8d2d06a3876ed78d74a569a338e3c8d63ce376206a"
     },
     {
       "platform": "surge",
       "file": "atlas.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/atlas.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/atlas.js",
       "status": 200,
       "matches_local": true,
       "sha256": "9694b703757017eb3d70a873303f368d72ff613404b993dbb5f75d811d8caa3f"
@@ -540,7 +564,7 @@
     {
       "platform": "surge",
       "file": "reader-v3.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-v3.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v3.css",
       "status": 200,
       "matches_local": true,
       "sha256": "c2d1bc0c2218c9152f575ad1f6db6b4b1c6462435b525f2471ace7fd062df20b"
@@ -548,7 +572,7 @@
     {
       "platform": "surge",
       "file": "atlas-poster.svg",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/atlas-poster.svg",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/atlas-poster.svg",
       "status": 200,
       "matches_local": true,
       "sha256": "44d00a569174f7f3e6b9c5d2f8233d6bd906ece467db1c242a705b5baf18eb60"
@@ -556,7 +580,7 @@
     {
       "platform": "surge",
       "file": "atlas-intro.mp4",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/atlas-intro.mp4",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/atlas-intro.mp4",
       "status": 200,
       "matches_local": true,
       "sha256": "8eef57b1fb3746f58ad189c4b8ee2bb474989dd07835fcccf72b42125c0bdfa4"
@@ -564,15 +588,15 @@
     {
       "platform": "surge",
       "file": "lab.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/lab.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/lab.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "6415096990c849437ebd4703af56d9ff20768692f02d1dda589a026041c3a4a4"
+      "sha256": "f80fa3ca2ce8bfaa99c4226ba859a9490114e51f11537ffac6cf1eb25bc7dd47"
     },
     {
       "platform": "surge",
       "file": "scripture.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/scripture.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/scripture.js",
       "status": 200,
       "matches_local": true,
       "sha256": "10595f378b31eb1a4b384c1866e9b6b1cde31ad9d4f780f573d318b6a1d8e6e0"
@@ -580,7 +604,7 @@
     {
       "platform": "surge",
       "file": "scripture.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/scripture.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/scripture.css",
       "status": 200,
       "matches_local": true,
       "sha256": "cbf30b1c14bceee48ed108fa196ffc101efccaadd4a7ece5ef95aae292c9fdfa"
@@ -588,7 +612,7 @@
     {
       "platform": "surge",
       "file": "reader-v5.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-v5.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v5.js",
       "status": 200,
       "matches_local": true,
       "sha256": "be0991691a371c8b80db8dae3e9d7ebf6b15d988242972415303d51c0d8c2dc1"
@@ -596,7 +620,7 @@
     {
       "platform": "surge",
       "file": "reader-v5.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-v5.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v5.css",
       "status": 200,
       "matches_local": true,
       "sha256": "619c5600dc18e99bf158c301539a08b65eb4f59c315ec28762648afb79e2d99a"
@@ -604,15 +628,15 @@
     {
       "platform": "surge",
       "file": "compass.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/compass.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/compass.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "da42abcc75ea609a3d8f1844236bde8bbde95a876cb425a2f2781f2b2acef238"
+      "sha256": "ebe72105fe35be8c285eaae14c78c07d595917159e78d20e8907c30d7d24ea02"
     },
     {
       "platform": "surge",
       "file": "reader-v6.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-v6.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v6.css",
       "status": 200,
       "matches_local": true,
       "sha256": "fb8fd5b66866f963809fde84842d37e4638046e6d4d2938753fd720be057ebbf"
@@ -620,127 +644,151 @@
     {
       "platform": "surge",
       "file": "reader-v6.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-v6.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v6.js",
       "status": 200,
       "matches_local": true,
       "sha256": "b2dc320ae4bdb085530c51469af0212c9a5a89ee97ba334f85a9f52167a83658"
     },
     {
       "platform": "surge",
-      "file": "reader-bundle-v6.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.surge.sh/reader-bundle-v6.css",
+      "file": "reader-bundle-v7.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-bundle-v7.css",
       "status": 200,
       "matches_local": true,
-      "sha256": "7f5aee5e7a48eccfdfa6742c193157c8f56deaef54ed671da95c9dfc8fcefc9f"
+      "sha256": "fc063e635c558a7d400e6e6a33af3d52e93d26cb6b205d9c9fb10708d541c9ab"
+    },
+    {
+      "platform": "surge",
+      "file": "reader-v7.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v7.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "76b8c461819944020186ddbb0143093e4d4c05fd030c1f0e913626947c637bc2"
+    },
+    {
+      "platform": "surge",
+      "file": "reader-v7.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/reader-v7.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "70e3813dcbc3ee4df3817d27d1fe53d469adea1688611f40a93bb578e61f76a4"
+    },
+    {
+      "platform": "surge",
+      "file": "bridge.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.surge.sh/bridge.html",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "9a681e7cf44a0ee937901d6e2daa0d02b2e13eaaa86faabd6fabbe6b2c19a6a9"
     },
     {
       "platform": "vercel",
       "file": "index.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/index.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/index.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "5885b9a80f356b7642797ba71a797101defb97247a766964dc34ccc9ddc2d31e"
+      "sha256": "f11b97b63a17e8ca77f7a4240b4b74bc533908576df57a72cb765ec359c238e4"
     },
     {
       "platform": "vercel",
       "file": "day-01.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/day-01.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/day-01.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "1d4c8be073f9ba824c57987b21c79521ecddcdd5cae264178c7110a86edeb499"
+      "sha256": "a88405b2e365235a09f34e7d28fd35323a493d49f3b0fe3098511b26d204ad4b"
     },
     {
       "platform": "vercel",
       "file": "day-23.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/day-23.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/day-23.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "95abfb8c53cc4fea895a40acc1f947ff03fdab74fefee231840b812232d9f177"
+      "sha256": "ab4197133fdffbca510c0da0603296a3b1edaa7efefe5a85446c44d0611d18db"
     },
     {
       "platform": "vercel",
       "file": "day-27.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/day-27.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/day-27.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "0b7b9b1e4006b2c756d5fa2c04dd21dc5b26a7abf3fb61db9d48a93cb364a51c"
+      "sha256": "1dace1293c1986d609c2b95525c4f0e224c7da1431b368802158ecc6a1a3c42d"
     },
     {
       "platform": "vercel",
       "file": "day-52.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/day-52.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/day-52.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "f181f5616c32f12c2872e59997d4c6f9fc649956f8fe4875a0c0b93466f9977b"
+      "sha256": "b90dae1b4dc79c89952b2a4052b268f38b1ec754688f4dc77e604d92ec82139e"
     },
     {
       "platform": "vercel",
       "file": "reader-apostles.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-apostles.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-apostles.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "d9c02bdd455f82634c06b4be7875e8fcb67ec5f3bd73f259d5fb288f56f7a0d1"
+      "sha256": "3c7d137db40917378dabca659ad84c37a6aa95d3b374d60bce9e5c481ab45b7a"
     },
     {
       "platform": "vercel",
       "file": "reader-nicene.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-nicene.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-nicene.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "ae1388cdde0429ba2bf3e6d7292185c5ae4e93b5c006052423a400f983b3e0a8"
+      "sha256": "969481cd51dfe5339f0b831c79756355f9bf9fb42fef705f0484e7ca9a1e916a"
     },
     {
       "platform": "vercel",
       "file": "reader-athanasian.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-athanasian.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-athanasian.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "3393e0dc224c831ec957fdf83cff299427eb2eb6072f41a0307a332b3fdbf0ab"
+      "sha256": "a6ca1ee7789f77ea6501f17ba29293c9035ae7c436deb27c26b32c19b2ac9407"
     },
     {
       "platform": "vercel",
       "file": "library.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/library.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/library.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "19bbd1adbc1c6472cde1b94968463397d69aa8bce6829915da92654819b82ee8"
+      "sha256": "23281532fad680cb7d55391702889b0c5a5741dd8c0980afdd14c94d14d7d7b9"
     },
     {
       "platform": "vercel",
       "file": "overview.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/overview.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/overview.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "16675b353d213a45c1164a0dd6908c0e5688d5fe7514707d7c876808e8e97bdf"
+      "sha256": "366f4f2f085a1e4f72e8c19c533ca75ebb33b8f7980c7f4710c2dc68aaac43dc"
     },
     {
       "platform": "vercel",
       "file": "history.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/history.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/history.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "e2a476ca0e52a42774dac7a5c9717785dd3bf8e93fec20c4b190b6e819a9cfb1"
+      "sha256": "4c802b584167dc030f76ee48078c89fa206da0068aef3efbfac26fe7484238aa"
     },
     {
       "platform": "vercel",
       "file": "forms.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/forms.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/forms.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "371babaa388c514d7c5cae1ec8fdf203b077363763a6c01985b5a5af09b07b0c"
+      "sha256": "95b7bf067e10094dc01e4fdb40d9e83ffbfbce19f7ee7ae44d0d38e1809ef2db"
     },
     {
       "platform": "vercel",
       "file": "memory.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/memory.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/memory.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "fd34bb1125f838855bc664c29e9ba2c2c922c91812dd70747aa368759ba73847"
+      "sha256": "597c3a9920db447189f02d92218d90385826d8cbf8a82e57ec2e72d93eb465dd"
     },
     {
       "platform": "vercel",
       "file": "reader.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader.css",
       "status": 200,
       "matches_local": true,
       "sha256": "d1a1ef1b8c0c257030b5a3b056964745572ba7a5c1152e4ef7a06b527360d2ca"
@@ -748,15 +796,15 @@
     {
       "platform": "vercel",
       "file": "reader.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "38f30f74594e5c34084e855f58bd9faa1fdc0f2b687d707539203d9fd0bbcb1e"
+      "sha256": "58042d3d8700ec35066772ac9d3c0f27350109fbc0b91361d35295cd45fc33ee"
     },
     {
       "platform": "vercel",
       "file": "reader-init.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-init.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-init.js",
       "status": 200,
       "matches_local": true,
       "sha256": "e8e16a48c5902a3958a244dcca8f530ff6d554dd5bc125a9e364d29a4617a373"
@@ -764,15 +812,15 @@
     {
       "platform": "vercel",
       "file": "annotations.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/annotations.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/annotations.js",
       "status": 200,
       "matches_local": true,
-      "sha256": "ec7c2170ef87778cf920f22d9816ce101089babedcb15b3c7d378abe2acf0ef6"
+      "sha256": "4b15cec2747a1d209d678769333b0dd8d3c1642305ff6b041cdbd9eebf9338ee"
     },
     {
       "platform": "vercel",
       "file": "fulltexts.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/fulltexts.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/fulltexts.json",
       "status": 200,
       "matches_local": true,
       "sha256": "1a1a2f9a3d79dc0f08e38ea53826b87c5aa65e3423dd20ab9ba66826f604f1f0"
@@ -780,7 +828,7 @@
     {
       "platform": "vercel",
       "file": "source-audit.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/source-audit.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/source-audit.json",
       "status": 200,
       "matches_local": true,
       "sha256": "c780b0ad08b3a9aecf7692468a361e7635517111bcdf4624d6bf33fb4129a426"
@@ -788,7 +836,7 @@
     {
       "platform": "vercel",
       "file": "cci-expansion.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/cci-expansion.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/cci-expansion.json",
       "status": 200,
       "matches_local": true,
       "sha256": "8bfafa4c9ab057b32ef9fee873a3eb4fa45b986d2950e6f5fa02374a4ca349ef"
@@ -796,7 +844,7 @@
     {
       "platform": "vercel",
       "file": "places.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/places.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/places.json",
       "status": 200,
       "matches_local": true,
       "sha256": "f17bc90fafabd1c6edda2cfef4fbdf58df0ff265e01d58f2ee59d62ed7e48247"
@@ -804,7 +852,7 @@
     {
       "platform": "vercel",
       "file": "creeds.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/creeds.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/creeds.json",
       "status": 200,
       "matches_local": true,
       "sha256": "33ee7538ce1ec64e8ff72675038b2dbee6296d172b29a74c6712fb85054ef43e"
@@ -812,7 +860,7 @@
     {
       "platform": "vercel",
       "file": "flashcards.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/flashcards.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/flashcards.json",
       "status": 200,
       "matches_local": true,
       "sha256": "b3d7799e38a3c8b8cf438438b6128ed64980f9025e6b71b6e40f58cf4886de32"
@@ -820,15 +868,15 @@
     {
       "platform": "vercel",
       "file": "search-index.json",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/search-index.json",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/search-index.json",
       "status": 200,
       "matches_local": true,
-      "sha256": "938ef0c2af98627954c69766f5663a31bc7e00dc8cbcfd98870696fb8c4c7c17"
+      "sha256": "84425dec7e9c25aba76a90d76be307efbd95e4ca9da650a0715a7916a8b123d7"
     },
     {
       "platform": "vercel",
       "file": "journey.svg",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/journey.svg",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/journey.svg",
       "status": 200,
       "matches_local": true,
       "sha256": "ec07d59769d00fb8679d2f7ce57b4ddc6f9935fa113e0f23fc00bc9066a7c8d2"
@@ -836,15 +884,15 @@
     {
       "platform": "vercel",
       "file": "atlas.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/atlas.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/atlas.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "7a65bdfa18e54c22708e78dacc7291744a1387d785d7efa59fd22fb966704945"
+      "sha256": "c29589780c8a4c46f3e2caed0b625ca03dfcff25490aac2fca0ee1e81511e488"
     },
     {
       "platform": "vercel",
       "file": "atlas.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/atlas.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/atlas.js",
       "status": 200,
       "matches_local": true,
       "sha256": "9694b703757017eb3d70a873303f368d72ff613404b993dbb5f75d811d8caa3f"
@@ -852,7 +900,7 @@
     {
       "platform": "vercel",
       "file": "reader-v3.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-v3.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v3.css",
       "status": 200,
       "matches_local": true,
       "sha256": "c2d1bc0c2218c9152f575ad1f6db6b4b1c6462435b525f2471ace7fd062df20b"
@@ -860,7 +908,7 @@
     {
       "platform": "vercel",
       "file": "atlas-poster.svg",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/atlas-poster.svg",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/atlas-poster.svg",
       "status": 200,
       "matches_local": true,
       "sha256": "44d00a569174f7f3e6b9c5d2f8233d6bd906ece467db1c242a705b5baf18eb60"
@@ -868,7 +916,7 @@
     {
       "platform": "vercel",
       "file": "atlas-intro.mp4",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/atlas-intro.mp4",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/atlas-intro.mp4",
       "status": 200,
       "matches_local": true,
       "sha256": "8eef57b1fb3746f58ad189c4b8ee2bb474989dd07835fcccf72b42125c0bdfa4"
@@ -876,15 +924,15 @@
     {
       "platform": "vercel",
       "file": "lab.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/lab.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/lab.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "b476e0ab24738cbd50feafe204fb118c22c9d5e21fa5393da39fd1baa54f8644"
+      "sha256": "cd95000859fdb587d0a0795e9077ac0f095e33964f4a23e75930afbb82a1c940"
     },
     {
       "platform": "vercel",
       "file": "scripture.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/scripture.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/scripture.js",
       "status": 200,
       "matches_local": true,
       "sha256": "10595f378b31eb1a4b384c1866e9b6b1cde31ad9d4f780f573d318b6a1d8e6e0"
@@ -892,7 +940,7 @@
     {
       "platform": "vercel",
       "file": "scripture.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/scripture.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/scripture.css",
       "status": 200,
       "matches_local": true,
       "sha256": "cbf30b1c14bceee48ed108fa196ffc101efccaadd4a7ece5ef95aae292c9fdfa"
@@ -900,7 +948,7 @@
     {
       "platform": "vercel",
       "file": "reader-v5.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-v5.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v5.js",
       "status": 200,
       "matches_local": true,
       "sha256": "be0991691a371c8b80db8dae3e9d7ebf6b15d988242972415303d51c0d8c2dc1"
@@ -908,7 +956,7 @@
     {
       "platform": "vercel",
       "file": "reader-v5.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-v5.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v5.css",
       "status": 200,
       "matches_local": true,
       "sha256": "619c5600dc18e99bf158c301539a08b65eb4f59c315ec28762648afb79e2d99a"
@@ -916,15 +964,15 @@
     {
       "platform": "vercel",
       "file": "compass.html",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/compass.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/compass.html",
       "status": 200,
       "matches_local": true,
-      "sha256": "fc4349e1dd542027d46a6ce8c40ddefc95b76d57d814f2e25b3e019aded85e4a"
+      "sha256": "afc95575a52baa3f2e40b33ba02f1fb0a843ff6256876a6ebf1737a1643c1b76"
     },
     {
       "platform": "vercel",
       "file": "reader-v6.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-v6.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v6.css",
       "status": 200,
       "matches_local": true,
       "sha256": "fb8fd5b66866f963809fde84842d37e4638046e6d4d2938753fd720be057ebbf"
@@ -932,35 +980,59 @@
     {
       "platform": "vercel",
       "file": "reader-v6.js",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-v6.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v6.js",
       "status": 200,
       "matches_local": true,
       "sha256": "b2dc320ae4bdb085530c51469af0212c9a5a89ee97ba334f85a9f52167a83658"
     },
     {
       "platform": "vercel",
-      "file": "reader-bundle-v6.css",
-      "url": "https://heidelberg-52-20261201-v6-gtstudy.vercel.app/reader-bundle-v6.css",
+      "file": "reader-bundle-v7.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-bundle-v7.css",
       "status": 200,
       "matches_local": true,
-      "sha256": "17b11c0e59e71803a78bba2cdb525711c13f7c67fa481a138d002a5d023ac48d"
+      "sha256": "2cd68dae899dbf8b87c9840d0ae48a2a615af8215d0de75f141529e1910ab2c7"
+    },
+    {
+      "platform": "vercel",
+      "file": "reader-v7.css",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v7.css",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "76b8c461819944020186ddbb0143093e4d4c05fd030c1f0e913626947c637bc2"
+    },
+    {
+      "platform": "vercel",
+      "file": "reader-v7.js",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/reader-v7.js",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "70e3813dcbc3ee4df3817d27d1fe53d469adea1688611f40a93bb578e61f76a4"
+    },
+    {
+      "platform": "vercel",
+      "file": "bridge.html",
+      "url": "https://heidelberg-52-20261202-v7-gtstudy.vercel.app/bridge.html",
+      "status": 200,
+      "matches_local": true,
+      "sha256": "9b3cb981e6df86d5b5921bfd192c6e4264ffe637010273c920b3dc9cdfbb9a87"
     }
   ],
   "summary": {
     "githubPages": {
-      "checked": 39,
-      "ok": 39,
-      "matches_local": 39
+      "checked": 42,
+      "ok": 42,
+      "matches_local": 42
     },
     "surge": {
-      "checked": 39,
-      "ok": 39,
-      "matches_local": 39
+      "checked": 42,
+      "ok": 42,
+      "matches_local": 42
     },
     "vercel": {
-      "checked": 39,
-      "ok": 39,
-      "matches_local": 39
+      "checked": 42,
+      "ok": 42,
+      "matches_local": 42
     }
   },
   "limits": [

@@ -1,0 +1,37 @@
+{
+  "edition": "heidelberg-52-20261203-v8-GTstudy",
+  "date": "2026-12-03",
+  "browser": "CUA embedded Chromium viewport simulation",
+  "all52lessons": {
+    "width": 320,
+    "coordinate_opened": true,
+    "argument_map_nodes": 3,
+    "five_steps": true,
+    "failures": []
+  },
+  "responsive": {
+    "page_types": 14,
+    "widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "checks": 84,
+    "failures": []
+  },
+  "interactions": [
+    "Filter32–44 exposes exactly13 course cards.",
+    "Drawer opens at390px, aria-expanded true, x=0, no overflow.",
+    "Parallel reader source and argument share same y in separate columns at1440px.",
+    "Guide scripture Romans14:7–9 shows rcuv2010 and clean passage; second click closes; close control works.",
+    "Search phrase阿们归主 returns new guide warfare-amen unit.",
+    "Night mode tested1024px and390px, no overflow; preference restored."
+  ],
+  "limitations": [
+    "Viewport simulation does not prove universal physical device performance.",
+    "External scripture and online maps require network."
+  ]
+}

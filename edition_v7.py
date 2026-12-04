@@ -70,4 +70,4 @@ def upgrade(root):
   if doc['key']=='heidelberg':continue
   for i,section in enumerate(doc['sections'],1):search.append({'title':doc['title']+' · '+section['title'],'url':f'library.html#source-{doc["key"]}-{i}','body':section['text']})
  (out/'search-index.json').write_text(json.dumps(search,ensure_ascii=False),encoding='utf8')
- (root/'qa/v7-build-report.json').write_text(json.dumps({'edition':'heidelberg-52-20261202-v7-GTstudy','bridge_count':len(cases),'lesson_coordinate_panels':52,'primary_scene_by_day':dict(enumerate(PRIMARY,1)),'coverage':sorted({n for c in cases for n in c['days']}),'bridge_original_characters':sum(len(json.dumps(c,ensure_ascii=False))for c in cases)},ensure_ascii=False,indent=2),encoding='utf8')
+ (root/'qa/v8-build-report.json').write_text(json.dumps({'edition':'heidelberg-52-20261202-v7-GTstudy','bridge_count':len(cases),'lesson_coordinate_panels':52,'primary_scene_by_day':dict(enumerate(PRIMARY,1)),'coverage':sorted({n for c in cases for n in c['days']}),'bridge_original_characters':sum(len(json.dumps(c,ensure_ascii=False))for c in cases)},ensure_ascii=False,indent=2),encoding='utf8')

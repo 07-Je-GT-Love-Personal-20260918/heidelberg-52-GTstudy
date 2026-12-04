@@ -9,6 +9,7 @@ on:
       - 'edition_v5.py'
       - 'edition_v6.py'
       - 'edition_v7.py'
+      - 'edition_v8.py'
       - 'icons_v6.py'
       - 'atlas*'
       - 'scripture*'

@@ -25,6 +25,9 @@ assert sum(len(soups[f'day-{n:02}.html'].select('.lesson .source-unit'))for n in
 assert all(len(soups[f'day-{n:02}.html'].select('.lesson-step'))==5 for n in range(1,53))
 assert len(soups['bridge.html'].select('.bridge-case'))==12
 assert all(len(soups[f'day-{n:02}.html'].select('.lesson-coordinate'))==1 for n in range(1,53))
+assert len(soups['guide.html'].select('.v8-unit'))==10
+assert all(len(s.select('.brand'))==0 for s in soups.values())
+assert all(len(soups[f'day-{n:02}.html'].select('.v8-lesson-map .v8-flow li'))==3 for n in range(1,53))
 source_data=json.loads((R/'content/fulltexts.json').read_text(encoding='utf-8'))
 source_checked=0
 lesson_source_checked=0

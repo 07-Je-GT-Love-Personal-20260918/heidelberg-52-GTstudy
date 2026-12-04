@@ -27,7 +27,7 @@ box.querySelector('button').onclick=close;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 document.addEventListener('click',e=>{
  const a=e.target.closest('a[data-scripture]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
- e.preventDefault();e.stopPropagation();if(active===a){close();return}
+ e.preventDefault();e.stopPropagation();if(active&&(active===a||active.href===a.href)&&!box.hidden){close();return}
  close();active=a;a.setAttribute('aria-expanded','true');a.setAttribute('aria-controls','scripture-reader');
  box.querySelector('#scripture-title').textContent=a.dataset.scripture;
  box.querySelector('#scripture-original').href=a.href;

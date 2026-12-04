@@ -116,4 +116,4 @@ def upgrade(root):
   path.write_text(html,encoding='utf8')
   snapshots[path.name]={'memory_maps':len(soup.select('.memory-map-v5')),'provenance_blocks':len(dedup)}
  for name in ['reader-v5.css','reader-v5.js']:shutil.copyfile(root/name,out/name)
- (root/'qa/v7-prelude-report.json').write_text(json.dumps({'pages':snapshots,'maps_total':sum(r['memory_maps']for r in snapshots.values())},ensure_ascii=False,indent=2),encoding='utf8')
+ (root/'qa/v8-prelude-report.json').write_text(json.dumps({'pages':snapshots,'maps_total':sum(r['memory_maps']for r in snapshots.values())},ensure_ascii=False,indent=2),encoding='utf8')

@@ -1,0 +1,66 @@
+{
+  "baseline": "v7.0.0-20261202",
+  "topic_pages": [
+    {
+      "page": "dist/overview.html",
+      "prior_anchor_count": 7,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/history.html",
+      "prior_anchor_count": 13,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/atlas.html",
+      "prior_anchor_count": 28,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/forms.html",
+      "prior_anchor_count": 8,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/bridge.html",
+      "prior_anchor_count": 34,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/compass.html",
+      "prior_anchor_count": 8,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/lab.html",
+      "prior_anchor_count": 10,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/library.html",
+      "prior_anchor_count": 477,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/memory.html",
+      "prior_anchor_count": 32,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/reader-apostles.html",
+      "prior_anchor_count": 3,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/reader-nicene.html",
+      "prior_anchor_count": 3,
+      "missing_prior_anchors": []
+    },
+    {
+      "page": "dist/reader-athanasian.html",
+      "prior_anchor_count": 3,
+      "missing_prior_anchors": []
+    }
+  ],
+  "fulltexts_data_unchanged": true
+}

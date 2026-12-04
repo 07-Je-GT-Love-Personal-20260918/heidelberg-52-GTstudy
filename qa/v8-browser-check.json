@@ -33,5 +33,18 @@
   "limitations": [
     "Viewport simulation does not prove universal physical device performance.",
     "External scripture and online maps require network."
-  ]
+  ],
+  "public_verification": {
+    "date": "2026-12-04",
+    "resources": 135,
+    "matching": 135,
+    "pages_run": 47235347453,
+    "vercel_deployment": "dpl_FAQC9rv9kPcU1No9gvKhEgrGb9vM",
+    "browser": [
+      "No brand node;collapsed contents icon observed.",
+      "Misery filter shows days2–4 only.",
+      "Day23 map has3correct arguments and parallel layout;no horizontal overflow.",
+      "Homepage visual layout inspected on public Vercel domain."
+    ]
+  }
 }

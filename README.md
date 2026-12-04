@@ -166,3 +166,10 @@ Vercel复用同一项目的生产发布，项目下生产域名会随当前版�
 2026-12-02 最终验收：Pages、Surge、Vercel各39项公开资源全部HTTP200，117/117与本地定稿一致。Pages任务46680841714成功；公开Vercel域名已实际打开课程并验证返回、前进。版本标识沿用2026-12-01启动的V6，恢复标签v6.0.0-20261201。
 
 
+
+
+## V8上线验收 · 2026-12-04
+
+GitHub Pages、Surge、Vercel三站共135项资源（45项/站）全部HTTP200，内容与本地定稿一致。Pages运行47235347453成功；Vercel生产部署dpl_FAQC9rv9kPcU1No9gvKhEgrGb9vM已就绪，V8域名绑定原生产项目。公开浏览器确认首页无品牌节点、罪苦筛选只显示主日2–4、第23主日三步图正确、默认并读正常。详见deployment.json与qa/v8-browser-check.json。
+
+固定恢复版本：[v8.0.0-20261203](https://github.com/07-Je-GT-Love-Personal-20260918/heidelberg-52-GTstudy/releases/tag/v8.0.0-20261203)。源码ZIP附于发布页。版本标识保留2026-12-03定稿日期，线上验收于2026-12-04完成。

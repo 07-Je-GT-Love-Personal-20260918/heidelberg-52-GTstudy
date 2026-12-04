@@ -11,3 +11,10 @@
 
 静态检查66页、28,994站内链接通过。2026-12-03联网CCI核对155个URL、232/232单元匹配。52课320px展开与14类页面六档屏宽共84组检查无横向溢出。详细报告见qa/v8-browser-check.json、qa/v8-source-audit.json与deployment.json。
 恢复标签v8.0.0-20261203；V1—V7保留。在线地图与经文依赖网络；跨域迁移笔记请先导出再导入。两个参考站的实际研读范围分层记录，不宣称所有长篇转载或CCI全站逐字通读。
+
+
+## V8上线验收 · 2026-12-04
+
+GitHub Pages、Surge、Vercel三站共135项资源（45项/站）全部HTTP200，内容与本地定稿一致。Pages运行47235347453成功；Vercel生产部署dpl_FAQC9rv9kPcU1No9gvKhEgrGb9vM已就绪，V8域名绑定原生产项目。公开浏览器确认首页无品牌节点、罪苦筛选只显示主日2–4、第23主日三步图正确、默认并读正常。详见deployment.json与qa/v8-browser-check.json。
+
+固定恢复版本：[v8.0.0-20261203](https://github.com/07-Je-GT-Love-Personal-20260918/heidelberg-52-GTstudy/releases/tag/v8.0.0-20261203)。源码ZIP附于发布页。版本标识保留2026-12-03定稿日期，线上验收于2026-12-04完成。
